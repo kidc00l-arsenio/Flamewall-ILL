@@ -9,15 +9,23 @@
   ],
   "levels": [
     {
-      "id": 1,
       "name": "Cyolix Never Clear",
       "author": "GGalaxxy",
-      "creators": [],
-      "showcaseBy": "GGalaxxy",
+      "pubicon": "Lily",
+      "creators": ["Lily (GGalaxxy)"],
       "showcase": "https://youtu.be/HIKmEWKZMj8",
+      "showcaseBy": "GGalaxxy",
       "botted": true,
+      "id": "297",
+      "version": "2.2",
+      "tps": 240,
       "cps": 8,
-      "password": "Free To Copy"
+      "password": "Free to copy",
+      "worldRecord": {
+        "player": "GGalaxxy",
+        "percent": 1,
+        "link": "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
+      }
     }
   ]
 }
