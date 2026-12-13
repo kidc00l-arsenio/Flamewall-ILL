@@ -10,35 +10,13 @@
   "levels": [
     {
       "id": 1,
-      "name": "Example Level One",
-      "author": "SomeCreator",
+      "name": "Cyolix Never Clear",
+      "author": "GGalaxxy",
       "creators": [],
-      "showcaseBy": "SomePlayer",
-      "showcase": "https://youtu.be/dQw4w9WgXcQ",
+      "showcaseBy": "GGalaxxy",
+      "showcase": "https://youtu.be/HIKmEWKZMj8",
       "botted": true,
-      "cps": 24,
-      "password": "Free To Copy"
-    },
-    {
-      "id": 2,
-      "name": "Example Level Two",
-      "author": "AnotherCreator",
-      "creators": ["Helper1", "Helper2"],
-      "showcaseBy": "AnotherPlayer",
-      "showcase": "https://youtu.be/dQw4w9WgXcQ",
-      "botted": false,
-      "cps": 18,
-      "password": "No Copy"
-    },
-    {
-      "id": 3,
-      "name": "Example Level Three",
-      "author": "ThirdCreator",
-      "creators": [],
-      "showcaseBy": "ThirdPlayer",
-      "showcase": "https://youtu.be/dQw4w9WgXcQ",
-      "botted": true,
-      "cps": 29,
+      "cps": 8,
       "password": "Free To Copy"
     }
   ]
