@@ -1,0 +1,45 @@
+{
+  "_help": "Edit this file to customise the list. 'levels' is in PLACEMENT ORDER (first = #1). Thumbnails are generated automatically from each level's 'showcase' YouTube link. 'botted' = showcase uses a bot (required for inhuman levels). 'cps' = peak clicks per second (max allowed: 30).",
+  "title": "FlamewallILL",
+  "subtitle": "Basically Impossible Flamewall GDPS Levels List",
+  "links": { "discord": "", "github": "" },
+  "editors": [
+    { "role": "owner", "name": "Flamewall", "link": "" },
+    { "role": "admin", "name": "CBF", "link": "" }
+  ],
+  "levels": [
+    {
+      "id": 1,
+      "name": "Example Level One",
+      "author": "SomeCreator",
+      "creators": [],
+      "showcaseBy": "SomePlayer",
+      "showcase": "https://youtu.be/dQw4w9WgXcQ",
+      "botted": true,
+      "cps": 24,
+      "password": "Free To Copy"
+    },
+    {
+      "id": 2,
+      "name": "Example Level Two",
+      "author": "AnotherCreator",
+      "creators": ["Helper1", "Helper2"],
+      "showcaseBy": "AnotherPlayer",
+      "showcase": "https://youtu.be/dQw4w9WgXcQ",
+      "botted": false,
+      "cps": 18,
+      "password": "No Copy"
+    },
+    {
+      "id": 3,
+      "name": "Example Level Three",
+      "author": "ThirdCreator",
+      "creators": [],
+      "showcaseBy": "ThirdPlayer",
+      "showcase": "https://youtu.be/dQw4w9WgXcQ",
+      "botted": true,
+      "cps": 29,
+      "password": "Free To Copy"
+    }
+  ]
+}
